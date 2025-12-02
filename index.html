@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="trafficLight.css" />
+    <title>Traffic Lights</title>
+</head>
+
+<body>
+
+    <div class="main">
+        <h1>Traffic Light</h1>
+        <div class="traffic-light">
+            <div class="light-button">
+                <button id="stop" onclick="onButton('stopBtn')">Stop</button>
+                <button id="Ready" onclick="onButton('readyBtn')">Ready</button>
+                <button id="Go" onclick="onButton('gobtn')">Go</button>
+            </div>
+
+            <div class="traffic-pole">
+                <div class="lights">
+                    <div id="light1" class="light-circle"></div>
+                    <div id="light2" class="light-circle"></div>
+                    <div id="light3" class="light-circle"></div>
+                </div>
+                <div class="pole"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
